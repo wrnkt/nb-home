@@ -1,7 +1,14 @@
-# Unix Terminals (Ghostty, iTerm2)
+## Unix Terminals (Ghostty, iTerm2)
 
-Both Ghostty and iTerm2 are pretty effective.
+Both options are pretty effective.
 
-iTerm2 is much more customizable, and works along with tmux, remote sessions, etc.
+> [!NOTE]
+> as of 12/13/26 `bluebook` is running macOS 15.4 
 
-Ghostty looks native on Darwin.
+### iTerm2
+* available for macOS 13+
+* very, very customizable
+* works along with tmux, remote sessions, etc
+
+### Ghostty
+* looks native on Darwin.
